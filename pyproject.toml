@@ -1,0 +1,28 @@
+[project]
+name = "fly-brain"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "HarrVans", email = "harristhomasevans@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "igraph>=1.0.0",
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "navis>=2.0.0",
+    "networkx>=3.7",
+    "numpy>=2.5.5",
+    "plotly>=7.2.0",
+    "polars>=2.2.0",
+    "scipy>=1.18.1",
+]
+
+[project.scripts]
+fly-brain = "fly_brain:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
